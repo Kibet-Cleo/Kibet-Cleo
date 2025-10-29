@@ -80,6 +80,8 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
 ### 🧩 Vulnerability Management
 <div align="center">
     <img src="https://img.shields.io/badge/-Qualys-ED2B2A?style=for-the-badge&logo=Qualys&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Nessus-00AEEF?style=for-the-badge&logo=tenable&logoColor=white" /> 
+    <img src="https://img.shields.io/badge/-OpenVAS-48A23F?style=for-the-badge&logo=openvas&logoColor=white" />
 </div>
 
 ---
