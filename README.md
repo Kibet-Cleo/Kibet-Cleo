@@ -1,6 +1,6 @@
 <!-- Profile Header -->
 <h1 align="center">👋 Hello, I'm Cleophas Kibet</h1>
-<p align="center"><b>Aspiring SOC Analyst | Detection &amp; Incident Response | CCNA</b></p>
+<p align="center"><b>SOC Analyst | Detection &amp; Incident Response | Network Administrator</b></p>
 <p align="center">
     <a href="https://linkedin.com/in/kibetcleophas/">
         <img src="https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -8,7 +8,7 @@
     <a href="https://github.com/Kibet-Cleo">
         <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="mailto:[your-email]">
+    <a href="mailto:[jonescleophas24@gmail.com]">
         <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
 </p>
