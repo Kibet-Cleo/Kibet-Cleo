@@ -109,7 +109,7 @@ A 30-day hands-on challenge covering SIEM setup, log analysis and attack detecti
 <div align="center">
     <img src="https://img.shields.io/badge/-CEH-B22222?style=for-the-badge" alt="Certified Ethical Hacker" />
     <img src="https://img.shields.io/badge/-CCNA-1BA0D7?&style=for-the-badge&logo=Cisco&logoColor=white" alt="CCNA" />
-    <img src="https://img.shields.io/badge/-[In_Progress:_Security+]-lightgrey?style=for-the-badge" alt="Security+ in progress" />
+    <img src="https://img.shields.io/badge/-In_Progress:_Security+-lightgrey?style=for-the-badge" alt="Security+ in progress" />
 </div>
 
 ---
