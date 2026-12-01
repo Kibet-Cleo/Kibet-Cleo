@@ -97,7 +97,7 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
 
 ### 🚀 Projects
 
-- **Detection Lab**
+- **Fully Operational SOC Lab**
 - **SOC Automation Project**
 - <a href="https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge">MYDFIR 30-Day SOC Analyst Challenge</a>
 
