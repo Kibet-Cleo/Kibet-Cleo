@@ -1,5 +1,6 @@
 <!-- Profile Header -->
-<h1 align="center">👋 Hello, I'm <span style="color:#0078D7;">Cleophas Kibet</span></h1>
+<h1 align="center">👋 Hello, I'm Cleophas Kibet</h1>
+<p align="center"><b>Aspiring SOC Analyst | Detection &amp; Incident Response | CCNA</b></p>
 <p align="center">
     <a href="https://linkedin.com/in/kibetcleophas/">
         <img src="https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -7,20 +8,16 @@
     <a href="https://github.com/Kibet-Cleo">
         <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
+    <a href="mailto:[your-email]">
+        <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
 </p>
 
 ---
 
-
 ### 💬 About Me
 
-I am deeply passionate about cybersecurity, driven by a relentless dedication to safeguarding digital assets and mitigating emerging threats. With a keen eye for detail and a knack for problem-solving, I thrive on the challenge of securing complex systems and networks. Eager to stay ahead of the curve in this dynamic field, I am committed to continuous learning and innovation to protect against evolving cyber risks.
-
----
-
-### 🎯 Objective
-
-My journey in technology has sparked a profound passion for cybersecurity, propelling me toward a career dedicated to protecting digital assets and combating cyber threats. With a focus on joining a **Security Operations Center (SOC) as an Analyst,** I am eager to leverage my skills in monitoring, detecting, and responding to security incidents. Additionally, I am driven to expand my expertise in penetration testing, further enhancing my ability to safeguard organizations against evolving cyber risks. Committed to continuous growth and development, I am poised to make meaningful contributions to the dynamic and vital field of cybersecurity.
+I'm a cybersecurity professional focused on monitoring, detecting and responding to security incidents. I build and run hands-on labs where I deploy a SIEM, write detections, automate alert handling and investigate simulated attacks from alert to case closure. I hold a **CCNA** and I'm looking for a **SOC Analyst** role, with **penetration testing** as my next area of growth.
 
 ---
 
@@ -34,16 +31,36 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
 
 ---
 
+### 🚀 Projects
+
+**🖥️ [Fully Operational SOC Lab](https://github.com/Kibet-Cleo/soc-lab)**
+A home SOC lab with Wazuh, Windows and Linux agents, TheHive for case management and Slack notifications, so that alerts become tickets assigned to analysts.
+- Built: [what you deployed, e.g. agents on Windows and Linux endpoints, alert-to-ticket workflow]
+- Practised: [e.g. simulating attacks, triaging alerts, writing detection rules]
+- Documented step by step with architecture diagram and screenshots
+
+**⚙️ SOC Automation Project**
+Automated alert enrichment and response using Shuffle SOAR, integrated with TheHive.
+- Built: [e.g. workflow from alert to enrichment to case creation to notification]
+- Outcome: [e.g. reduced manual triage steps, automated case creation]
+- [Link to repo]
+
+**🔍 [MYDFIR 30-Day SOC Analyst Challenge](https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge)**
+A 30-day hands-on challenge covering SIEM setup, log analysis and attack detection.
+- Covered: [e.g. Elastic, Sysmon, attack simulation and detection]
+
+---
+
 ### 🛠️ Skills
 
 | Skill | Associated Project |
 |-------|--------------------|
-| SIEM Implementation and Log Analysis | <a href="https://google.com">Detection Lab</a> |
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a> |
-| Security Automation with Shuffle SOAR | SOC Automation Lab |
-| Incident Response Planning and Execution | SOC Automation Lab |
-| Case Management with TheHive | SOC Automation Lab |
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab |
+| SIEM implementation and log analysis | [Detection Lab](#) |
+| Network traffic monitoring and attack detection | [Detection Lab](#) |
+| Security automation with Shuffle SOAR | SOC Automation Project |
+| Incident response planning and execution | SOC Automation Project |
+| Case management with TheHive | SOC Automation Project |
+| Scripting and automation for threat mitigation ([Python / Bash / PowerShell]) | SOC Automation Project |
 
 ---
 
@@ -56,8 +73,6 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
     <img src="https://img.shields.io/badge/-Zeek-777BB4?style=for-the-badge&logo=Zeek&logoColor=white" />
 </div>
 
----
-
 ### 💻 Endpoint & EDR
 <div align="center">
     <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?style=for-the-badge&logo=Microsoft&logoColor=white" />
@@ -65,23 +80,26 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
     <img src="https://img.shields.io/badge/-CrowdStrike_Falcon-EF3124?style=for-the-badge&logo=crowdstrike&logoColor=white" />
 </div>
 
----
-
 ### 📊 SIEM
 <div align="center">
-    <img src="https://img.shields.io/badge/-CrowdStrike_Falcon-EF3124?style=for-the-badge&logo=crowdstrike&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Wazuh-005571?style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?style=for-the-badge&logo=Microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=Splunk&logoColor=white" />
     <img src="https://img.shields.io/badge/-Elastic-005571?style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
----
-
 ### 🧩 Vulnerability Management
 <div align="center">
     <img src="https://img.shields.io/badge/-Qualys-ED2B2A?style=for-the-badge&logo=Qualys&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Nessus-00AEEF?style=for-the-badge&logo=tenable&logoColor=white" /> 
+    <img src="https://img.shields.io/badge/-Nessus-00AEEF?style=for-the-badge&logo=tenable&logoColor=white" />
     <img src="https://img.shields.io/badge/-OpenVAS-48A23F?style=for-the-badge&logo=openvas&logoColor=white" />
+</div>
+
+### 🧠 Frameworks &amp; Concepts
+<div align="center">
+    <img src="https://img.shields.io/badge/-MITRE_ATT&CK-B22222?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/-Incident_Response-444444?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/-Log_Analysis-444444?style=for-the-badge" />
 </div>
 
 ---
@@ -90,16 +108,8 @@ My journey in technology has sparked a profound passion for cybersecurity, prope
 
 <div align="center">
     <img src="https://img.shields.io/badge/-CCNA-1BA0D7?&style=for-the-badge&logo=Cisco&logoColor=white" />
-    
+    <img src="https://img.shields.io/badge/-[In_Progress:_Security+]-lightgrey?style=for-the-badge" />
 </div>
-
----
-
-### 🚀 Projects
-
-- **Fully Operational SOC Lab**
-- **SOC Automation Project**
-- <a href="https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge">MYDFIR 30-Day SOC Analyst Challenge</a>
 
 ---
 
