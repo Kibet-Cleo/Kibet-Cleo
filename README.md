@@ -35,14 +35,14 @@ I'm a cybersecurity professional focused on monitoring, detecting and responding
 
 **🖥️ [Fully Operational SOC Lab](https://github.com/Kibet-Cleo/soc-lab)**
 A home SOC lab with Wazuh, Windows and Linux agents, TheHive for case management and Slack notifications, so that alerts become tickets assigned to analysts.
-- Built: [what you deployed, e.g. agents on Windows and Linux endpoints, alert-to-ticket workflow]
-- Practised: [e.g. simulating attacks, triaging alerts, writing detection rules]
+- Built: agents on Windows and Linux endpoints, alert-to-ticket workflow
+- Practised: simulating attacks, triaging alerts, writing detection rules
 - Documented step by step with architecture diagram and screenshots
 
 **⚙️ SOC Automation Project**
 Automated alert enrichment and response using Shuffle SOAR, integrated with TheHive.
-- Built: [e.g. workflow from alert to enrichment to case creation to notification]
-- Outcome: [e.g. reduced manual triage steps, automated case creation]
+- Built: workflow from alert to enrichment to case creation to notification
+- Outcome: reduced manual triage steps, automated case creation
 - [Link to repo]
 
 **🔍 [MYDFIR 30-Day SOC Analyst Challenge](https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge)**
