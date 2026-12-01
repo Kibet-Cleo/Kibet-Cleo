@@ -8,7 +8,7 @@
     <a href="https://github.com/Kibet-Cleo">
         <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="mailto:[jonescleophas24@gmail.com]">
+    <a href="mailto:jonescleophas24@gmail.com">
         <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
 </p>
@@ -107,8 +107,9 @@ A 30-day hands-on challenge covering SIEM setup, log analysis and attack detecti
 ### 🎓 Certifications
 
 <div align="center">
-    <img src="https://img.shields.io/badge/-CCNA-1BA0D7?&style=for-the-badge&logo=Cisco&logoColor=white" />
-    <img src="https://img.shields.io/badge/-[In_Progress:_Security+]-lightgrey?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/-CEH-B22222?style=for-the-badge" alt="Certified Ethical Hacker" />
+    <img src="https://img.shields.io/badge/-CCNA-1BA0D7?&style=for-the-badge&logo=Cisco&logoColor=white" alt="CCNA" />
+    <img src="https://img.shields.io/badge/-[In_Progress:_Security+]-lightgrey?style=for-the-badge" alt="Security+ in progress" />
 </div>
 
 ---
