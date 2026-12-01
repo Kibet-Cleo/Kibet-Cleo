@@ -47,7 +47,7 @@ Automated alert enrichment and response using Shuffle SOAR, integrated with TheH
 
 **🔍 [MYDFIR 30-Day SOC Analyst Challenge](https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge)**
 A 30-day hands-on challenge covering SIEM setup, log analysis and attack detection.
-- Covered: [e.g. Elastic, Sysmon, attack simulation and detection]
+- Covered: Elastic, Sysmon, attack simulation and detection
 
 ---
 
