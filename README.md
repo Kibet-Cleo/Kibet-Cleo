@@ -17,7 +17,7 @@
 
 ### 💬 About Me
 
-Network engineer turned security analyst. I keep enterprise networks running by day and defend them by design: monitoring with SIEM and SOAR, hunting threats on the endpoint, and closing vulnerabilities before they're exploited. CEH certified and CCNA qualified, with hands-on experience in CrowdStrike, Qualys VMDR, Kaspersky Security Center and privileged access management. I also run a home SOC lab where I build detections and automate response. Starting in a SOC Analyst role and building toward **Security Engineering and Penetration Testing,** where deep network knowledge meets offensive and defensive security.
+Network engineer turned security analyst. I keep enterprise networks running by day and defend them by design. My strengths are **security monitoring, threat detection, incident response, vulnerability management and endpoint protection,** backed by a solid grounding in **network administration and infrastructure. CEH certified and CCNA qualified,** I also run a home SOC lab where I build detections and automate response. Starting in a **SOC Analyst role** and building toward **Security Engineering and Penetration Testing,** where deep network knowledge meets offensive and defensive security.
 
 ---
 
