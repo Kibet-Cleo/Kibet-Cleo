@@ -43,7 +43,7 @@ A home SOC lab with Wazuh, Windows and Linux agents, TheHive for case management
 Automated alert enrichment and response using Shuffle SOAR, integrated with TheHive.
 - Built: workflow from alert to enrichment to case creation to notification
 - Outcome: reduced manual triage steps, automated case creation
-- [Link to repo]
+- 
 
 **🔍 [MYDFIR 30-Day SOC Analyst Challenge](https://github.com/Kibet-Cleo/MYDFIR-30-Day-SOC-Analyst-Challenge)**
 A 30-day hands-on challenge covering SIEM setup, log analysis and attack detection.
