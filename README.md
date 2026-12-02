@@ -17,7 +17,7 @@
 
 ### 💬 About Me
 
-I'm a cybersecurity professional focused on monitoring, detecting and responding to security incidents. I build and run hands-on labs where I deploy a SIEM, write detections, automate alert handling and investigate simulated attacks from alert to case closure. I hold a **CCNA** and I'm looking for a **SOC Analyst** role, with **penetration testing** as my next area of growth.
+Network engineer turned security analyst. I keep enterprise networks running by day and defend them by design: monitoring with SIEM and SOAR, hunting threats on the endpoint, and closing vulnerabilities before they're exploited. CEH certified and CCNA qualified, with hands-on experience in CrowdStrike, Qualys VMDR, Kaspersky Security Center and privileged access management. I also run a home SOC lab where I build detections and automate response. Starting in a SOC Analyst role and building toward **Security Engineering and Penetration Testing,** where deep network knowledge meets offensive and defensive security.
 
 ---
 
